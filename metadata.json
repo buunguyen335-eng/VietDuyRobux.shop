@@ -1,0 +1,6 @@
+{
+  "name": "VietDuyRobux",
+  "description": "VietDuyRobux.com - Shop Robux Uy Tín, Bán Acc Roblox & Dịch Vụ Game Tự Động",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
